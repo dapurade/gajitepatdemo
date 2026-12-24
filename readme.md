@@ -49,15 +49,13 @@ On the login page, click **Isi akun demo** (*Fill demo account*) to auto-fill cr
 
 ## Screenshots
 
-*Replace the paths below after uploading your screenshots to `docs/screenshots/`.*
-
 | Desktop Login | Mobile Login (PWA) |
 | :---: | :---: |
-| `docs/screenshots/login-desktop.png` | `docs/screenshots/login-mobile.png` |
+| <img src="docs/screenshots/login-desktop.png" alt="Desktop Login" width="460"> | <img src="docs/screenshots/login-mobile.png" alt="Mobile Login" width="220"> |
 
 | Admin Dashboard & Payroll | Mobile Selfie + GPS Clock-In |
 | :---: | :---: |
-| `docs/screenshots/admin-dashboard.png` | `docs/screenshots/employee-clockin.png` |
+| <img src="docs/screenshots/admin-dashboard.png" alt="Admin Dashboard" width="460"> | <img src="docs/screenshots/employee-clockin.png" alt="Mobile Clock-In" width="220"> |
 
 ---
 
